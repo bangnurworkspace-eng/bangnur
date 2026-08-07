@@ -1,0 +1,18 @@
+
+> react-example@0.0.0 dev
+> vite
+
+7:30:38 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v6.4.3  ready in 410 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+7:30:51 AM [vite] vite.config.ts changed, restarting server...
+Port 3000 is in use, trying another one...
+7:30:51 AM [vite] server restarted.
+
+  ➜  Local:   http://localhost:3001/
+  ➜  Network: http://169.254.8.1:3001/
+  ➜  Network: http://169.254.9.1:3001/
+  ➜  Network: http://169.254.169.1:3001/

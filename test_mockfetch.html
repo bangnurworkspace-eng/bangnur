@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <script type="module">
+    import { setupMockApi } from './src/lib/mockApi.ts';
+    setupMockApi();
+    fetch('/api/categories').then(r => r.json()).then(console.log).catch(console.error);
+    fetch('/api/categories', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: 'Test' })
+    }).then(r => r.json()).then(console.log).catch(console.error);
+  </script>
+</body>
+</html>

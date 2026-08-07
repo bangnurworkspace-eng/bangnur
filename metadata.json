@@ -1,0 +1,6 @@
+{
+  "name": "Inventaris Gudang",
+  "description": "Aplikasi manajemen inventaris gudang pribadi tanpa login. Fitur termasuk dashboard statistik, manajemen barang, peminjaman, dan pengembalian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
